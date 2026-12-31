@@ -1,0 +1,15 @@
+[
+  {
+    "type": "overmap_terrain",
+    "id": "spn_roadside_turnout",
+    "name": "roadside turnout",
+    "sym": "o",
+    "color": "dark_gray",
+    "see_cost": "none",
+    "extras": "none",
+    "mondensity": 0,
+    "flags": [
+      "NO_ROTATE"
+    ]
+  }
+]
