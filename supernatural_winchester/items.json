@@ -1,0 +1,283 @@
+[
+  {
+    "id": "spn_dean_colt_1911",
+    "type": "GUN",
+    "copy-from": "m1911",
+    "name": {
+      "str": "Dean's engraved Colt 1911",
+      "str_pl": "Dean's engraved Colt 1911s"
+    },
+    "description": "A gleaming nickel-plated Colt M1911A1 with ivory grips and fine scrollwork along the slide. Dean Winchester's trusty everyday sidearm.",
+    "color": "white",
+    "price": 120000,
+    "price_postapoc": 4500,
+    "proportional": {
+      "dispersion": 0.9,
+      "durability": 1.2
+    },
+    "extend": {
+      "flags": [
+        "DURABLE_MELEE"
+      ]
+    }
+  },
+  {
+    "id": "spn_the_colt",
+    "type": "GUN",
+    "copy-from": "colt_army",
+    "name": {
+      "str": "The Colt",
+      "str_pl": "The Colts"
+    },
+    "description": "An antique 1835 Colt Paterson revolver crafted by Samuel Colt himself. A pentagram is carved into the walnut grip, and the barrel bears the Latin inscription 'Non timebo mala'—I will fear no evil. Legend says there are only five things in all of creation it cannot kill.",
+    "color": "brown",
+    "price": 500000,
+    "price_postapoc": 25000,
+    "proportional": {
+      "range": 1.35,
+      "dispersion": 0.7,
+      "durability": 1.5
+    },
+    "extend": {
+      "flags": [
+        "NEVER_JAMS",
+        "NON_FOULING",
+        "DURABLE_MELEE"
+      ]
+    }
+  },
+  {
+    "id": "spn_sawed_off_db",
+    "type": "GUN",
+    "copy-from": "shotgun_d",
+    "name": {
+      "str": "sawed-off double-barreled shotgun",
+      "str_pl": "sawed-off double-barreled shotguns"
+    },
+    "description": "A side-by-side 12-gauge shotgun with the barrels and stock hacksawed down for close-quarters work and easy stashing beneath a leather jacket. A Winchester trunk staple.",
+    "weight": "2200 g",
+    "volume": "1500 ml",
+    "proportional": {
+      "range": 0.65,
+      "dispersion": 1.25
+    }
+  },
+  {
+    "id": "spn_shot_rocksalt",
+    "type": "AMMO",
+    "copy-from": "shot_bird",
+    "name": {
+      "str": "12 gauge rock salt shell",
+      "str_pl": "12 gauge rock salt shells"
+    },
+    "description": "A hand-loaded 12-gauge hull packed with coarse kosher rock salt instead of lead shot. Stingy against zombies, famously effective at blasting vengeful spirits back into the ether.",
+    "color": "white",
+    "price": 120,
+    "price_postapoc": 25
+  },
+  {
+    "id": "spn_demon_knife",
+    "type": "GENERIC",
+    "copy-from": "knife_combat",
+    "name": {
+      "str": "demon-killing knife",
+      "str_pl": "demon-killing knives"
+    },
+    "description": "An ancient, battle-worn dagger with an antler grip and tarnished steel blade etched with cryptic runes. Its exact origin is a mystery, but few things walk away after meeting its edge.",
+    "color": "dark_gray",
+    "bashing": 6,
+    "cutting": 22,
+    "to_hit": 2,
+    "price": 250000,
+    "price_postapoc": 15000,
+    "extend": {
+      "flags": [
+        "DURABLE_MELEE"
+      ]
+    }
+  },
+  {
+    "id": "spn_silver_knife",
+    "type": "GENERIC",
+    "copy-from": "knife_combat",
+    "name": {
+      "str": "pure silver hunting knife",
+      "str_pl": "pure silver hunting knives"
+    },
+    "description": "A keen blade forged from solid sterling silver with a worn wooden grip. Essential trunk equipment for werewolves, shapeshifters, and anything else allergic to precious metals.",
+    "color": "white",
+    "material": [
+      "silver",
+      "wood"
+    ],
+    "price": 45000,
+    "price_postapoc": 4000
+  },
+  {
+    "id": "spn_iron_poker",
+    "type": "TOOL",
+    "copy-from": "crowbar",
+    "name": {
+      "str": "pure iron fireplace poker",
+      "str_pl": "pure iron fireplace pokers"
+    },
+    "description": "A hefty bar of solid wrought iron pulled from an old hearth. Swings straight through ghosts, crushes skulls just fine, and still pries open stubborn crates and coffins.",
+    "material": [
+      "iron"
+    ],
+    "bashing": 16,
+    "color": "dark_gray",
+    "price": 2500,
+    "price_postapoc": 500
+  },
+  {
+    "id": "spn_holy_water",
+    "type": "COMESTIBLE",
+    "copy-from": "water_clean",
+    "name": {
+      "str_sp": "holy water"
+    },
+    "description": "Clean spring water blessed by a priest—or quietly dipped out of the nearest church font when nobody was looking. Burns demons on contact and still quenches thirst in a pinch.",
+    "color": "light_cyan",
+    "price": 500,
+    "price_postapoc": 200
+  },
+  {
+    "id": "spn_dean_amulet",
+    "type": "ARMOR",
+    "copy-from": "badge_fbi",
+    "name": {
+      "str": "brass amulet",
+      "str_pl": "brass amulets"
+    },
+    "description": "A worn bronze-and-brass pendant depicting a grinning, horned face strung on a dark leather cord. A Christmas gift from Sam that Dean has never taken off.",
+    "symbol": "[",
+    "color": "yellow",
+    "weight": "45 g",
+    "volume": "10 ml",
+    "material": [
+      "brass"
+    ],
+    "price": 1500,
+    "price_postapoc": 100
+  },
+  {
+    "id": "spn_fake_fbi_id",
+    "type": "ARMOR",
+    "copy-from": "badge_fbi",
+    "name": {
+      "str": "fake FBI badge & ID",
+      "str_pl": "fake FBI badges & IDs"
+    },
+    "description": "A surprisingly convincing leather wallet housing a brass FBI shield and laminated credentials for 'Special Agent Hamill.' Doesn't impress zombies much, though.",
+    "color": "yellow",
+    "price": 10000,
+    "price_postapoc": 50
+  },
+  {
+    "id": "spn_emf_meter",
+    "type": "GENERIC",
+    "name": {
+      "str": "EMF reader",
+      "str_pl": "EMF readers"
+    },
+    "description": "A scuffed handheld electromagnetic field detector rigged together from an old Walkman housing and five colored LEDs. Built by a hunter to sniff out restless spirits and sulfur trails.",
+    "symbol": ";",
+    "color": "green",
+    "weight": "240 g",
+    "volume": "250 ml",
+    "material": [
+      "plastic",
+      "steel"
+    ],
+    "price": 6500,
+    "price_postapoc": 300
+  },
+  {
+    "id": "spn_chalk",
+    "type": "GENERIC",
+    "name": {
+      "str": "box of ritual chalk",
+      "str_pl": "boxes of ritual chalk"
+    },
+    "description": "Heavy white sidewalk chalk stuffed inside a battered cardboard sleeve. Handy for sketching quick Devil's Traps, Enochian sigils, or warning arrows on concrete floors.",
+    "symbol": ",",
+    "color": "white",
+    "weight": "180 g",
+    "volume": "150 ml",
+    "material": [
+      "paper"
+    ],
+    "price": 400,
+    "price_postapoc": 50
+  },
+  {
+    "id": "spn_tape_classic_rock",
+    "type": "GENERIC",
+    "name": {
+      "str": "classic rock cassette tape",
+      "str_pl": "classic rock cassette tapes"
+    },
+    "description": "A hand-labeled cassette tape loaded with Zeppelin, AC/DC, Metallica, and Kansas. Rule number one of the Impala: driver picks the music, shotgun shuts his cakehole.",
+    "symbol": ";",
+    "color": "light_gray",
+    "weight": "60 g",
+    "volume": "100 ml",
+    "material": [
+      "plastic"
+    ],
+    "price": 800,
+    "price_postapoc": 100
+  },
+  {
+    "id": "spn_winchester_journal",
+    "type": "BOOK",
+    "name": {
+      "str": "John Winchester's Journal",
+      "str_pl": "copies of John Winchester's Journal"
+    },
+    "description": "A thick, leather-bound notebook stuffed with cramped handwriting, polaroids, newspaper clippings, Latin exorcisms, salt-and-burn checklists, and decades of hard-won survival knowledge.",
+    "weight": "750 g",
+    "volume": "1000 ml",
+    "price": 0,
+    "price_postapoc": 5000,
+    "bashing": 2,
+    "material": [
+      "leather",
+      "paper"
+    ],
+    "symbol": "?",
+    "color": "brown",
+    "skill": "survival",
+    "required_level": 0,
+    "max_level": 4,
+    "intelligence": 6,
+    "time": 25,
+    "fun": 1
+  },
+  {
+    "id": "spn_bobby_notes",
+    "type": "BOOK",
+    "name": {
+      "str": "Bobby Singer's Field Notes",
+      "str_pl": "copies of Bobby Singer's Field Notes"
+    },
+    "description": "A coffee-stained spiral binder labeled 'IDJITS' filled with rough field-medicine notes, improvised stitching tips, and blunt reminders on staying alive.",
+    "weight": "480 g",
+    "volume": "750 ml",
+    "price": 0,
+    "price_postapoc": 3000,
+    "bashing": 1,
+    "material": [
+      "paper"
+    ],
+    "symbol": "?",
+    "color": "light_blue",
+    "skill": "firstaid",
+    "required_level": 0,
+    "max_level": 3,
+    "intelligence": 6,
+    "time": 20,
+    "fun": 0
+  }
+]
