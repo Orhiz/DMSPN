@@ -1,0 +1,13 @@
+[
+  {
+    "type": "start_location",
+    "id": "sloc_spn_impala",
+    "name": "Roadside Turnout (The Impala)",
+    "terrain": [
+      "spn_roadside_turnout"
+    ],
+    "flags": [
+      "ALLOW_OUTSIDE"
+    ]
+  }
+]
