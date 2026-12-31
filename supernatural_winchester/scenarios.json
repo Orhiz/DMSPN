@@ -1,0 +1,20 @@
+[
+  {
+    "type": "scenario",
+    "id": "spn_saving_people",
+    "name": "Saving People, Hunting Things",
+    "points": 0,
+    "description": "You pulled Baby off the two-lane asphalt just outside town to check a lead on a nest of weird deaths. Then the radios died, the highways went quiet, and things that definitely aren't human started crawling out of the woods. Good thing the trunk is loaded.",
+    "allowed_locs": [
+      "sloc_spn_impala"
+    ],
+    "professions": [
+      "spn_dean_winchester"
+    ],
+    "start_name": "Roadside Turnout",
+    "flags": [
+      "LONE_START",
+      "FORGIVING"
+    ]
+  }
+]
