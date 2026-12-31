@@ -1,0 +1,217 @@
+[
+  {
+    "type": "item_group",
+    "id": "spn_trunk_weapons",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "spn_sawed_off_db",
+        "ammo-item": "spn_shot_rocksalt",
+        "charges": 2
+      },
+      {
+        "item": "remington_870",
+        "ammo-item": "shot_00",
+        "charges": 5
+      },
+      {
+        "item": "spn_the_colt",
+        "ammo-item": "44paper",
+        "charges": 6
+      },
+      {
+        "item": "44paper",
+        "charges": 7
+      },
+      {
+        "item": "shot_00",
+        "charges": 25
+      },
+      {
+        "item": "shot_slug",
+        "charges": 15
+      },
+      {
+        "item": "spn_shot_rocksalt",
+        "charges": 40
+      },
+      {
+        "item": "45_acp",
+        "charges": 50
+      },
+      {
+        "item": "m1911mag",
+        "ammo-item": "45_acp",
+        "charges": 7
+      },
+      {
+        "item": "m1911mag",
+        "ammo-item": "45_acp",
+        "charges": 7
+      },
+      {
+        "item": "bandolier_shotgun"
+      },
+      {
+        "item": "flaregun",
+        "ammo-item": "signal_flare",
+        "charges": 1
+      },
+      {
+        "item": "signal_flare",
+        "charges": 8
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "spn_trunk_occult",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "machete"
+      },
+      {
+        "item": "machete"
+      },
+      {
+        "item": "scabbard"
+      },
+      {
+        "item": "spn_silver_knife"
+      },
+      {
+        "item": "spn_iron_poker"
+      },
+      {
+        "item": "spn_holy_water",
+        "container-item": "flask_glass"
+      },
+      {
+        "item": "spn_holy_water",
+        "container-item": "flask_glass"
+      },
+      {
+        "item": "salt",
+        "charges": 200
+      },
+      {
+        "item": "spn_emf_meter"
+      },
+      {
+        "item": "spn_chalk"
+      },
+      {
+        "item": "spn_winchester_journal"
+      },
+      {
+        "item": "spn_bobby_notes"
+      },
+      {
+        "item": "badge_detective"
+      },
+      {
+        "item": "matchbook"
+      },
+      {
+        "item": "matchbook"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "spn_trunk_tools",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "toolbox"
+      },
+      {
+        "item": "shovel"
+      },
+      {
+        "item": "crowbar"
+      },
+      {
+        "item": "hammer"
+      },
+      {
+        "item": "screwdriver"
+      },
+      {
+        "item": "duct_tape",
+        "charges": 200
+      },
+      {
+        "item": "rope_30"
+      },
+      {
+        "item": "medium_battery_cell",
+        "ammo-item": "battery",
+        "charges": 500,
+        "container-item": "flashlight"
+      },
+      {
+        "item": "gasoline",
+        "charges": 4000,
+        "container-item": "jerrycan"
+      },
+      {
+        "item": "hose"
+      },
+      {
+        "item": "jumper_cable"
+      },
+      {
+        "item": "binoculars"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "spn_trunk_supplies",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "bandages",
+        "count": 10
+      },
+      {
+        "item": "aspirin",
+        "charges": 20
+      },
+      {
+        "item": "antibiotics",
+        "charges": 10
+      },
+      {
+        "item": "disinfectant",
+        "charges": 10
+      },
+      {
+        "item": "whiskey",
+        "container-item": "bottle_glass"
+      },
+      {
+        "item": "water_clean",
+        "container-item": "canteen"
+      },
+      {
+        "item": "spn_tape_classic_rock"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "spn_backseat_gear",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "duffelbag"
+      },
+      {
+        "item": "jacket_flannel"
+      }
+    ]
+  }
+]
