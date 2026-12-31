@@ -1,0 +1,280 @@
+[
+  {
+    "id": "spn_impala_1967",
+    "type": "vehicle",
+    "name": "1967 Chevrolet Impala (Baby)",
+    "blueprint": [
+      "-o++o-",
+      "+=##'-",
+      "+=##'-",
+      "-o++o-"
+    ],
+    "parts": [
+      {
+        "x": 0,
+        "y": 0,
+        "parts": [
+          "frame#cross",
+          "seat_leather#windshield_front",
+          "seatbelt",
+          "controls",
+          "dashboard",
+          "stereo",
+          "horn_car",
+          "vehicle_alarm",
+          "roof"
+        ]
+      },
+      {
+        "x": 0,
+        "y": -1,
+        "parts": [
+          "frame#vertical_left",
+          "door#nw"
+        ]
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "parts": [
+          "frame#cross",
+          "seat_leather#windshield_front",
+          "seatbelt",
+          "roof"
+        ]
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "parts": [
+          "frame#vertical_right",
+          "door#ne"
+        ]
+      },
+      {
+        "x": 1,
+        "y": -1,
+        "parts": [
+          "frame#vertical_T_left",
+          "windshield#wheel_left",
+          "wheel_mount_medium_steerable",
+          "wheel"
+        ]
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "parts": [
+          "frame#horizontal_2",
+          "windshield#cover_left"
+        ]
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "parts": [
+          "frame#horizontal_2",
+          "windshield#cover_right"
+        ]
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "parts": [
+          "frame#vertical_T_right",
+          "windshield#wheel_right",
+          "wheel_mount_medium_steerable",
+          "wheel"
+        ]
+      },
+      {
+        "x": 2,
+        "y": -1,
+        "parts": [
+          "frame#nw",
+          "halfboard#nw",
+          "headlight"
+        ]
+      },
+      {
+        "x": 2,
+        "y": 0,
+        "parts": [
+          "frame#horizontal_front",
+          "halfboard#cover_left",
+          "engine_v8",
+          "alternator_car"
+        ]
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "parts": [
+          "frame#horizontal_front",
+          "halfboard#cover_right",
+          "battery_car"
+        ]
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "parts": [
+          "frame#ne",
+          "halfboard#ne",
+          "headlight"
+        ]
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "parts": [
+          "frame#vertical_left",
+          "door#sw"
+        ]
+      },
+      {
+        "x": -1,
+        "y": 0,
+        "parts": [
+          "frame#cross",
+          "seat_leather",
+          "seatbelt",
+          "roof"
+        ]
+      },
+      {
+        "x": -1,
+        "y": 1,
+        "parts": [
+          "frame#cross",
+          "seat_leather",
+          "seatbelt",
+          "roof"
+        ]
+      },
+      {
+        "x": -1,
+        "y": 2,
+        "parts": [
+          "frame#vertical_right",
+          "door#se"
+        ]
+      },
+      {
+        "x": -2,
+        "y": -1,
+        "parts": [
+          "frame#vertical_left",
+          "halfboard#vertical_left",
+          "wheel_mount_medium",
+          "wheel"
+        ]
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "parts": [
+          "frame#cross",
+          "trunk",
+          {
+            "part": "tank",
+            "fuel": "gasoline"
+          }
+        ]
+      },
+      {
+        "x": -2,
+        "y": 1,
+        "parts": [
+          "frame#cross",
+          "trunk"
+        ]
+      },
+      {
+        "x": -2,
+        "y": 2,
+        "parts": [
+          "frame#vertical_right",
+          "halfboard#vertical_right",
+          "wheel_mount_medium",
+          "wheel"
+        ]
+      },
+      {
+        "x": -3,
+        "y": -1,
+        "parts": [
+          "frame#sw",
+          "halfboard#sw",
+          "muffler"
+        ]
+      },
+      {
+        "x": -3,
+        "y": 0,
+        "parts": [
+          "frame#horizontal_rear",
+          "trunk"
+        ]
+      },
+      {
+        "x": -3,
+        "y": 1,
+        "parts": [
+          "frame#horizontal_rear",
+          "trunk"
+        ]
+      },
+      {
+        "x": -3,
+        "y": 2,
+        "parts": [
+          "frame#se",
+          "halfboard#se"
+        ]
+      }
+    ],
+    "items": [
+      {
+        "x": -3,
+        "y": 0,
+        "chance": 100,
+        "item_groups": [
+          "spn_trunk_weapons"
+        ]
+      },
+      {
+        "x": -3,
+        "y": 1,
+        "chance": 100,
+        "item_groups": [
+          "spn_trunk_occult"
+        ]
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "chance": 100,
+        "item_groups": [
+          "spn_trunk_tools"
+        ]
+      },
+      {
+        "x": -2,
+        "y": 1,
+        "chance": 100,
+        "item_groups": [
+          "spn_trunk_supplies"
+        ]
+      },
+      {
+        "x": -1,
+        "y": 1,
+        "chance": 100,
+        "item_groups": [
+          "spn_backseat_gear"
+        ]
+      }
+    ]
+  }
+]
