@@ -1,0 +1,56 @@
+[
+  {
+    "type": "mapgen",
+    "om_terrain": "spn_roadside_turnout",
+    "method": "json",
+    "weight": 100,
+    "object": {
+      "fill_ter": "t_pavement",
+      "rows": [
+        "........................",
+        "........................",
+        "yyyy..yyyy..yyyy..yyyy..",
+        "........................",
+        "........................",
+        "SSSSSSSSSSSSSSSSSSSSSSSS",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "SS,,,,,,,,,,,,,,,,,,,,SS",
+        ",,,,,,,,,,,,,,,,,,,,,,,,",
+        "gg,,,,,,,,,,,,,,,,,,,,gg",
+        "gggggggggggggggggggggggg",
+        "gggggggggggggggggggggggg",
+        "gggggggggggggggggggggggg",
+        "ggsggggggggsgggggggggsgg",
+        "gggggggggggggggggggggggg",
+        "ggggggggsggggggggggsgggg"
+      ],
+      "terrain": {
+        ".": "t_pavement",
+        "y": "t_pavement_y",
+        "S": "t_sidewalk",
+        ",": "t_dirt",
+        "g": "t_grass",
+        "s": "t_shrub"
+      },
+      "place_vehicles": [
+        {
+          "vehicle": "spn_impala_1967",
+          "x": 12,
+          "y": 8,
+          "chance": 100,
+          "rotation": 0,
+          "fuel": 100,
+          "status": 2
+        }
+      ]
+    }
+  }
+]
